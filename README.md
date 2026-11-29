@@ -16,7 +16,7 @@ A.2.2)Otonom Uçuş ve Bölge Tarama
 
 Drone ne yapabilmeli?: İHA Önceden belirlenen GPS koordinatlarına göre kendisine atanmış bölgeye otonom olarak gidebilmeli ve bu bölgedeki yolları tarayabilmeli
 
-Neden Gerekli?: Havada onlarca İHA olacak hepsi tam olarka kendi bölgesini taramazsa bazı bölgeler eksik taranır ve harita eksik kalır.
+Neden Gerekli?: Havada onlarca İHA olacak hepsi tam olarak kendi bölgesini taramazsa bazı bölgeler eksik taranır ve harita eksik kalır.
 
 Yazılımsal Olarak Nasıl Gerçekleştirilebilir?: ArduPilot ve Mission Planner kullanılarak uçuş rotaları oluşturulabilir. GPS ve otopilot sistemi sayesinde drone belirlenen rotayı takip edebilir.
 
@@ -38,11 +38,11 @@ A.2.5)Yol Durumlarının Güncellenmesi:
 
 Drone ne yapabilmeli? Daha önce taranmış yolları belirli aralıklarla tekrar kontrol ederek yol durumundaki değişiklikleri tespit edebilmeli.
 
-Neden gerekli? Deprem sonrasında yolların durumu zamanla değişebilir. Daha önce açık olan bir yol artçı depremlerden dolayı sonradan kapanabilir veya kapalı olan bir yol insan çalışmları sayesinde yeniden ulaşıma açılabilir.
+Neden gerekli? Deprem sonrasında yolların durumu zamanla değişebilir. Daha önce açık olan bir yol artçı depremlerden dolayı sonradan kapanabilir veya kapalı olan bir yol insan çalışmaları sayesinde yeniden ulaşıma açılabilir.
 
 Yazılımsal olarak nasıl gerçekleştirilebilir? Drone'un uçuş rotası belirli aralıklarla aynı bölgeleri tekrar tarayacak şekilde planlanabilir. Yeni görüntüler önceki görüntülerle karşılaştırılarak yol durumundaki değişiklikler belirlenebilir.
 
-A.3)Pseudacode
+A.3)Pseudocode
 1.Başla.
 
 2.Rasathaneden uyarı gelmesini bekle.

@@ -1,0 +1,14 @@
+1.Başla.
+
+2.Rasathaneden uyarı gelmesini bekle.
+
+3.Rasathaneden uyarı geldiğinde:
+	3.1. Otonom kalkış yap.
+	3.2. Önceden Belirlenmiş Rotaya git
+	3.3.Kamera ile görüntü topla ve yol durumunu belirle
+	3.4.Verileri yer kontrol istasyonuna gönder
+	3.5.Belirlenmiş rota tamamlandı mı
+		3.5.2 Tamamlanmadı 3.3’üncü adıma geri dön
+		3.5.1.Tamamlandı
+			3.5.1.1 Yer kontrol istasyonu iniş emri verdi ise iniş yap iniş emri 				verilmediyse 3.2’inci adıma dön
+Bitir.

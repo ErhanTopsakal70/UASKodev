@@ -1,0 +1,20 @@
+1.Deprem uyarısının drone istasyonlarına geç ulaşması
+Nedeni: Kandilli Rasathanesi'nden gelen uyarının merkezi kontrol sistemine veya drone istasyonlarına iletilmesi sırasında iletişim gecikmeleri yaşanabilir. Ayrıca erken uyarı süresi her depremde aynı olmayabilir.
+
+Sistem üzerindeki etkisi: Drone'lar deprem başlamadan önce havalanamayabilir veya görevlerine planlanan zamanda başlayamayabilir.
+
+Çözüm:Kandilli Rasathanesi ve merkezi kontrol sistemi arasındaki iletişim düzenli olarak test edilmeli, olası bağlantı sorunları önceden giderilmelidir.
+
+2. Deprem sonrasında iletişim altyapısının zarar görmesi
+Nedeni: Deprem nedeniyle baz istasyonları, internet altyapısı veya elektrik sistemleri zarar görebilir.
+
+Sistem üzerindeki etkisi: Drone ile yer kontrol sistemi arasındaki iletişim kesilebilir. Toplanan yol görüntüleri ve tespit sonuçları merkezi sisteme zamanında aktarılamayabilir.
+
+Çözüm: Şehrin farklı noktalarına genel şebekeden bağımsız çalışan güç kaynakları ve bu kaynaklar ile çalışan haberleşme istasyonları
+
+3. Görüntü işleme sırasında hatalı tespit yapılması
+Nedeni: Deprem sonrasında oluşabilecek toz, duman, enkaz, gölgeler ve kötü ışık koşulları kamera görüntülerinin analizini zorlaştırabilir.
+
+Sistem üzerindeki etkisi: YOLO ve OpenCV tarafından yapılan analizlerde yol üzerindeki engeller gözden kaçabilir veya gerçekte açık olan yollar kapalı olarak sınıflandırılabilir.
+
+Çözüm önerisi: Aynı rota belirli aralıklarla birden fazla kez taranmalıdır. Böylece tozun dağılması ve görüntü koşullarının iyileşmesiyle daha net görüntüler elde edilerek hatalı tespitler azaltılabilir.

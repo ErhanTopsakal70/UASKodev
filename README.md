@@ -59,7 +59,7 @@ A.3)Pseudacode
 Bitir.
 
 
-A.4)Probleler ve Çözümler
+A.4)Problemler ve Çözümler
 A.4.1)Deprem uyarısının drone istasyonlarına geç ulaşması
 Nedeni: Kandilli Rasathanesi'nden gelen uyarının merkezi kontrol sistemine veya drone istasyonlarına iletilmesi sırasında iletişim gecikmeleri yaşanabilir. Ayrıca erken uyarı süresi her depremde aynı olmayabilir.
 

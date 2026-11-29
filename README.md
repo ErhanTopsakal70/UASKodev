@@ -8,7 +8,7 @@ A.2.1)Rasathaneden Gelen Bilgi ile Otonom Kalkış
 
 Drone ne yapabilmeli?: İHA’lar Rasathaneden gelen veriler ile otonom bir biçimde kalkış yapabilmeli
 
-Nedem Gerekli?: Böylesine büyük bir şehir taraması için belki onlarca hatta yüze yakın drone gerekecek hepsini birer pilot atamak imkansız. 
+Neden Gerekli?: Böylesine büyük bir şehir taraması için belki onlarca hatta yüze yakın drone gerekecek hepsini birer pilot atamak imkansız. 
 
 Yazılımsal Olarak Nasıl Gerçekleştirilebilir?: Rasathane ile İHA'lar arasında sürekli bir iletişim olmalıdır. Bu iletişim, internet üzerinden sağlanan bir veri aktarım sistemi aracılığıyla gerçekleştirilebilir. İHA'ların otonom kalkışı için ArduPilot uçuş kontrol yazılımı kullanılabilir. ArduPilot, merkezi kontrol sisteminden gelen kalkış komutunu alarak motorları ve uçuş sistemlerini kontrol eder. Böylece İHA'lar herhangi bir insan müdahalesine gerek kalmadan otomatik olarak havalanabilir.
 

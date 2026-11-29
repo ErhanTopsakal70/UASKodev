@@ -18,3 +18,17 @@ Nedeni: Deprem sonrasında oluşabilecek toz, duman, enkaz, gölgeler ve kötü 
 Sistem üzerindeki etkisi: YOLO ve OpenCV tarafından yapılan analizlerde yol üzerindeki engeller gözden kaçabilir veya gerçekte açık olan yollar kapalı olarak sınıflandırılabilir.
 
 Çözüm önerisi: Aynı rota belirli aralıklarla birden fazla kez taranmalıdır. Böylece tozun dağılması ve görüntü koşullarının iyileşmesiyle daha net görüntüler elde edilerek hatalı tespitler azaltılabilir.
+
+4. Drone'un görev sırasında enerji veya donanım sorunu yaşaması
+Nedeni: Uzun uçuş süresi, yüksek enerji tüketimi, batarya performansının düşmesi veya deprem sonrasında drone istasyonlarının zarar görmesi görev sırasında sorun oluşturabilir.
+
+Sistem üzerindeki etkisi: Drone görevini tamamlayamadan iniş yapmak zorunda kalabilir veya tamamen devre dışı kalabilir. Bu durumda sorumlu olduğu bölgenin yol taraması eksik kalabilir.
+
+Çözüm:Görev sırasında yaşanabilecek arızalar ve enerji sorunları göz önünde bulundurularak ihtiyaç duyulandan daha fazla drone bulundurulmalıdır. Böylece görevini tamamlayamayan drone'ların yerine yedek drone'lar kullanılabilir.
+
+5.Drone'un iniş alanının kullanılamaz hâle gelmesi
+Nedeni: Deprem nedeniyle drone istasyonlarının bulunduğu iniş alanlarının enkaz veya hasar nedeniyle kapanması.
+
+Sistem üzerindeki etkisi: Drone görevini tamamladıktan sonra güvenli iniş yapamayabilir.
+
+Çözüm önerisi: Her drone için birden fazla alternatif iniş alanı önceden belirlenmelidir.

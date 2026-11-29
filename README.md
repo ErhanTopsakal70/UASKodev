@@ -1,4 +1,4 @@
-A.1)Proje Tanıtımı:Sabit kanatlı İHA’lar ile olası istanbul depremi sonrası açık ve kapalı yolların internet üzerinden bütün insanlara bildirilmesi. 
+A.1)Proje Tanıtımı: Sabit kanatlı İHA’lar ile olası istanbul depremi sonrası açık ve kapalı yolların internet üzerinden bütün insanlara bildirilmesi. 
 Amaç deprem sonrası oluşacak büyük karmaşayı önlemek ve insanların güvenle şehri boşaltabilmesi. 
 Çalışma mantığı: Kandilli Rasathanesi deprem dalgaları şehre ulaşmadan 35-40 saniye önce depremin olacağı haberini alabiliyor böylece İHA’lar depremden çok kısa bir süre önce havalanıp şehri taramaya başlayacak ve bütün kapalı ve açık yolların haritasını çıkarıp yayınlayacak
 

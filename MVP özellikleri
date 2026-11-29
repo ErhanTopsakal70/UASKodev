@@ -1,0 +1,38 @@
+2.1)Rasathaneden Gelen Bilgi ile Otonom Kalkış
+
+Drone ne yapabilmeli?: İHA’lar Rasathaneden gelen veriler ile otonom bir biçimde kalkış yapabilmeli
+
+Nedem Gerekli?: Böylesine büyük bir şehir taraması için belki onlarca hatta yüze yakın drone gerekecek hepsini birer pilot atamak imkansız. 
+
+Yazılımsal Olarak Nasıl Gerçekleştirilebilir?: Rasathane ile İHA'lar arasında sürekli bir iletişim olmalıdır. Bu iletişim, internet üzerinden sağlanan bir veri aktarım sistemi aracılığıyla gerçekleştirilebilir. İHA'ların otonom kalkışı için ArduPilot uçuş kontrol yazılımı kullanılabilir. ArduPilot, merkezi kontrol sisteminden gelen kalkış komutunu alarak motorları ve uçuş sistemlerini kontrol eder. Böylece İHA'lar herhangi bir insan müdahalesine gerek kalmadan otomatik olarak havalanabilir.
+
+2.2)Otonom Uçuş ve Bölge Tarama
+
+Drone ne yapabilmeli?: İHA Önceden belirlenen GPS koordinatlarına göre kendisine atanmış bölgeye otonom olarak gidebilmeli ve bu bölgedeki yolları tarayabilmeli
+
+Neden Gerekli?: Havada onlarca İHA olacak hepsi tam olarka kendi bölgesini taramazsa bazı bölgeler eksik taranır ve harita eksik kalır.
+
+Yazılımsal Olarak Nasıl Gerçekleştirilebilir?: ArduPilot ve Mission Planner kullanılarak uçuş rotaları oluşturulabilir. GPS ve otopilot sistemi sayesinde drone belirlenen rotayı takip edebilir.
+
+2.3)Yolların Durum Tespiti
+
+Drone ne yapabilmeli? Uçuş sırasında yolların görüntülerini alabilmeli ve bu görüntülerden yolların açık, kapalı veya kısmen kapalı olduğunu belirleyebilmeli.
+Neden gerekli? Projenin temel amacı deprem sonrasında hangi yolların kullanılabilir durumda olduğunu tespit etmektir.
+
+Yazılımsal olarak nasıl gerçekleştirilebilir?:  Kamera görüntüleri Python ve OpenCV kullanılarak işlenebilir. YOLO gibi nesne tespit modelleriyle yollardaki enkaz, devrilmiş binalar ve diğer engeller belirlenebilir. Elde edilen sonuçlara göre yol durumu sınıflandırılabilir.
+
+2.4)Verilerin internet üzerinden yayınlanması
+Drone ne yapabilmeli?: Tespit ettiği yol durumlarını ve koordinat bilgilerini bir sunucuya gönderebilmeli.
+
+Neden gerekli?: Toplanan bilgilerin yalnızca drone içerisinde kalması bir işe yaramaz. İnsanların ve arama kurtarma ekiplerinin bu bilgilere internet üzerinden erişebilmesi gerekir.
+
+Yazılımsal olarak nasıl gerçekleştirilebilir?: İnternet üzerinde haritayı oluşturmak için Google Maps API kullanılabilir.
+
+2.5)Yol Durumlarının Güncellenmesi:
+
+
+Drone ne yapabilmeli? Daha önce taranmış yolları belirli aralıklarla tekrar kontrol ederek yol durumundaki değişiklikleri tespit edebilmeli.
+
+Neden gerekli? Deprem sonrasında yolların durumu zamanla değişebilir. Daha önce açık olan bir yol artçı depremlerden dolayı sonradan kapanabilir veya kapalı olan bir yol insan çalışmları sayesinde yeniden ulaşıma açılabilir.
+
+Yazılımsal olarak nasıl gerçekleştirilebilir? Drone'un uçuş rotası belirli aralıklarla aynı bölgeleri tekrar tarayacak şekilde planlanabilir. Yeni görüntüler önceki görüntülerle karşılaştırılarak yol durumundaki değişiklikler belirlenebilir.
